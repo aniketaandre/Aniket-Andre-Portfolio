@@ -48,8 +48,8 @@ export default function FeedbackSection() {
             <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
             <polyline points="22 4 12 14.01 9 11.01" />
           </svg>
-          <p>Thank you! Your mail app is opening now.</p>
-          <small>If nothing opened, email me directly at {site.contact.email}</small>
+          <p>Thank you!</p>
+          <small>{site.contact.email}</small>
         </div>
       ) : (
         <form onSubmit={handleSubmit}>

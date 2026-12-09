@@ -147,7 +147,7 @@ export default function LinktreeApp() {
         className="fade-in mt-auto pt-12 text-center text-xs"
         style={{ color: "var(--text-muted)", animationDelay: "0.4s" }}
       >
-        &copy; 2026 {site.name}
+        &copy;  {site.name}
       </footer>
     </div>
   );
