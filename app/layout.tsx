@@ -8,9 +8,11 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: `${site.name} · Links`,
-  description: site.bio,
+export const metadata = {
+  title: "Aniket Andre | Computer Science Engineering Student & Data Scientist",
+  description:
+    "Personal portfolio of Aniket Andre: AI/ML projects, open-source contributions, blogs and more.",
+  verification: { google: "EU5-bjiX0vEE3EvpvsmT-p3mIw1ksG874HicEYoqwKw" },
 };
 
 export default function RootLayout({
