@@ -11,8 +11,17 @@ const geistSans = Geist({
 export const metadata = {
   title: "Aniket Andre | Computer Science Engineering Student & Data Scientist",
   description:
-    "Personal portfolio of Aniket Andre: AI/ML projects, open-source contributions, blogs and more.",
+    "Aniket Andre is a Computer Science Engineering student specializing in Data Science. Explore his AI/ML projects, open-source contributions, technical blogs and portfolio.",
   verification: { google: "EU5-bjiX0vEE3EvpvsmT-p3mIw1ksG874HicEYoqwKw" },
+  openGraph: {
+    title: "Aniket Andre | Data Science & AI Engineer",
+    description:
+      "Portfolio of Aniket Andre: AI/ML projects, open-source work and technical blogs.",
+    url: "https://aniketandre.vercel.app",
+    siteName: "Aniket Andre",
+    type: "website",
+  },
+  alternates: { canonical: "https://aniketandre.vercel.app" },
 };
 
 export default function RootLayout({
